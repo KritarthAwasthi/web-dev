@@ -1,0 +1,86 @@
+body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-image: url('logo1.webp');
+            background-size: 800px 800px;
+            background-position: center;
+            background-repeat:no-repeat; 
+            background-attachment: fixed;
+            margin: 0;
+            min-height: 100vh;
+        }
+        h2 {
+            color: #000000;
+            font-size: 2em;
+            font-family: 'Georgia', serif;
+        }
+        form {
+            background: rgba(255,255,255,0.93);
+            padding: 30px 40px;
+            margin: 50px auto 0 auto;
+            border-radius: 20px;
+            box-shadow: 0 0 16px #888;
+            max-width: 540px;
+            font-size: 1.08em;
+        }
+        label {
+            display: block;
+            margin-bottom: 6px;
+            color: #000000;
+            font-family: 'Tahoma', sans-serif;
+        }
+        input[type="text"], input[type="password"], input[type="email"], textarea, select {
+            width: 100%;
+            padding: 7px;
+            margin-bottom: 14px;
+            border: 2px solid #ccc;
+            border-radius: 4px;
+            font-size: 1em;
+        }
+        textarea {
+            resize: vertical;
+            height: 52px;
+        }
+        .form-group { margin-bottom: 13px; }
+        .checkbox-group, .radio-group { margin-bottom: 11px; }
+        .form-buttons { text-align: center; margin-top: 20px;
+            
+            padding-top: 14px;
+            border-radius: 8px;
+        }
+        button {
+            padding: 8px 29px;
+            font-size: 1.1em;
+            font-family: 'Georgia', serif;
+            border-radius: 5px;
+            border: 2px solid #003366;
+             background: #f5d96b; 
+            color: #003366;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.18s;
+        }
+        
+        .error {
+            color: #c7002d;
+            margin-bottom: 14px;
+            font-size: 1.05em;
+            font-weight: bold;
+        }
+        
+        a:link {
+            color: #003366;
+            text-decoration: underline;
+        }
+        a:visited {
+            color: #700088;
+            font-style: italic;
+        }
+        a:active {
+            color: #ff0000;
+            background: #fff3cd;
+        }
+        a:hover {
+            color: #ed7d31;
+            text-decoration: none;
+            font-weight: bold;
+        }

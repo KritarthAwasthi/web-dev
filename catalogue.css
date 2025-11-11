@@ -1,0 +1,32 @@
+table {
+        width: 70%;
+        margin: 40px auto;
+        border-collapse: collapse;
+        font-family: Arial;
+}
+
+th, td{
+        font-size: larger;
+        text-align: center;
+        border: 1px solid #aaa;
+        padding: 12px;
+}
+
+th {
+        background: #ffe1b1;
+}
+
+.add-cart-btn {
+        font-size: large;
+        background: orange;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 8px 19px;
+        font-weight: bold;
+        cursor: pointer;
+}
+
+.add-cart-btn:hover {
+        background: #ff9900;
+}

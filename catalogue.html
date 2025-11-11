@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Catalogue</title>
+    <link rel="stylesheet" href="catalogue.css">
+    
+</head>
+<body>
+    <h2 style="text-align:center;margin-top:32px;">Book Catalogue</h2>
+    <table>
+        <tr><th>image</th><th>Book Name</th><th>Price</th><th>Action</th></tr>
+        <tr>
+        <tr> 
+            <td><img src="XMLbible.webp" style="height: 100px;" alt=""></td><td>XML bible</td>
+        <td>$24</td> 
+    <td><button class="add-cart-btn" onclick="addToCart('XML bible', 24)">Add to cart</button></td></tr>
+        <tr><td><img src="htmlin24hours.webp" style="height: 100px;" alt=""></td> <td>HTML in 24 hours</td>
+        <td>$23</td>
+    <td><button class="add-cart-btn" onclick="addToCart('HTML in 24 hours', 23)">Add to cart</button></td></tr>
+            <td><img src="java2.webp" style="height: 100px;" alt=""></td>
+            <td>Java 2</td>
+            <td>$35.5</td>
+            <td><button class="add-cart-btn" onclick="addToCart('Java 2', 35.5)">Add to cart</button></td>
+        </tr>
+        <tr>
+            <td><img src="bookai.webp" style="height: 100px;" alt=""></td>
+            <td>Book AI</td>
+            <td>$40.5</td>
+            <td><button class="add-cart-btn" onclick="addToCart('Book AI', 40.5)">Add to cart</button></td>
+        </tr>
+    </table>
+    <p style="text-align:center;"><a href="cart.html">Go to Cart</a></p>
+    <script src="catalogue.js"></script>
+</body>
+</html>

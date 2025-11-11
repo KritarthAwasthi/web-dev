@@ -1,0 +1,17 @@
+table {
+        width: 65%;
+        margin: 55px auto 30px auto;
+        border-collapse: collapse;
+        font-family: Arial;
+}
+
+th,
+td {
+        font-size: larger;
+        border: 1px solid #aaa;
+        padding: 12px;
+}
+
+th {
+        background: #ffdcb5;
+}
